@@ -1,0 +1,9 @@
+{
+  "name": "llm-constitution",
+  "version": "1.0.0",
+  "description": "Bootstrap Claude LLM rules into a project",
+  "bin": {
+    "llm-constitution": "index.js"
+  },
+  "license": "MIT"
+}
